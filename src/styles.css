@@ -102,7 +102,7 @@ a:hover { color: var(--accent); }
 .timeline .eyebrow { color: var(--muted); }
 .timeline h3 { margin-top: .38rem; }
 .timeline .organization { margin-top: .25rem; color: var(--olive); font-weight: 700; }
-.timeline li > p:last-child { color: var(--muted); margin-top: .5rem; }
+.timeline li > p:not(.eyebrow, .organization) { color: var(--muted); margin-top: .5rem; }
 .about-intro { color: var(--muted); margin-top: .9rem; max-width: 39ch; }
 .education { display: grid; gap: .9rem; list-style: none; padding: 0; margin-top: 1.5rem; }
 .education li span { display: block; color: var(--muted); font-size: .89rem; }

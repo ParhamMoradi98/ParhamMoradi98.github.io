@@ -58,7 +58,9 @@ for (const [page, nodes] of docs) {
 
 test("quick answers and project demos use native controls", () => {
   const homepage = docs.get("index.html");
-  assert.equal(homepage.filter((node) => node.tagName === "details").length, 3);
+  const answers = homepage.filter((node) => node.tagName === "details");
+  assert.equal(answers.length, 4);
+  assert.ok(answers.some((answer) => elements(answer).some((node) => attribute(node, "href") === "#tcs-cibc")));
   assert.equal(homepage.some((node) => node.tagName === "script"), false);
   const videos = docs.get("chatbot/index.html").filter((node) => node.tagName === "video");
   assert.equal(videos.length, 2);
