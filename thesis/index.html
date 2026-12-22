@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Parham Moradi’s University of Waterloo thesis on learning hospital scheduling costs from observed decisions and testing alternative policies in simulation.">
+    <title>Patient Scheduling with Inverse RL | Parham Moradi</title>
+    <link rel="stylesheet" href="../src/styles.css">
+    <link rel="stylesheet" href="../src/case-study.css">
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">PM</span><span>Parham Moradi</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html#projects">Work</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about-me">About</a>
+        </nav>
+        <a class="button button-outline header-cta" href="../Parham_CV.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main-content" class="container case-main" tabindex="-1">
+      <header class="case-hero">
+        <a class="case-back" href="../index.html#projects"><span aria-hidden="true">←</span> Selected work</a>
+        <p class="eyebrow case-kicker">Case study 01 <span aria-hidden="true">/</span> Master’s thesis</p>
+        <h1>Learning how hospitals schedule patients</h1>
+        <p class="case-lede">I used inverse reinforcement learning to estimate how hospital schedulers weigh waiting against rejection, then tested alternative scheduling policies in simulation.</p>
+        <dl class="case-facts">
+          <div><dt>Research setting</dt><dd>University of Waterloo</dd></div>
+          <div><dt>Methods</dt><dd>Riccati &amp; Hamiltonian</dd></div>
+          <div><dt>Largest simulated cost reduction</dt><dd>62%</dd></div>
+        </dl>
+      </header>
+
+      <div class="case-layout">
+        <nav class="case-index" aria-label="On this page">
+          <p class="eyebrow">On this page</p>
+          <ol>
+            <li><a href="#thesis-summary">Problem &amp; approach</a></li>
+            <li><a href="#thesis-results">Estimation error</a></li>
+            <li><a href="#cost-reduction">Counterfactual results</a></li>
+          </ol>
+        </nav>
+
+        <article class="case-content" aria-label="Patient scheduling case study">
+          <section class="case-section" id="thesis-summary">
+            <p class="eyebrow case-kicker">01 / Research question</p>
+            <h2>What do scheduling decisions reveal?</h2>
+            <p>Admitting a patient, asking them to wait, and turning them away each have consequences. Those trade-offs are rarely written down. I worked backward from historical scheduling decisions to estimate two key quantities: the cost of making patients wait and the cost of rejecting them.</p>
+            <h3>Comparing two inverse reinforcement learning methods</h3>
+            <p>I used Riccati and Hamiltonian approaches to estimate cost parameters from observed actions. I cleaned hospital datasets with more than 80 columns, combined redundant categories, and used hypothesis and sensitivity testing to evaluate the estimates. I then built a simulation to compare scheduling policies under those estimated costs.</p>
+            <ul class="case-tags" aria-label="Methods and tools">
+              <li>Inverse reinforcement learning</li>
+              <li>Optimization</li>
+              <li>Hypothesis testing</li>
+              <li>Python</li>
+              <li>Simulation</li>
+            </ul>
+          </section>
+
+          <section class="case-section" id="thesis-results">
+            <p class="eyebrow case-kicker">02 / Estimation error</p>
+            <h2>How the methods behave as the horizon grows</h2>
+            <p>In the thesis experiments, the Riccati approach converged faster with shorter histories (under 500 days of data), while the Hamiltonian approach scaled better at longer horizons. The original plots show estimation error on a logarithmic scale for two patient classes, split by method and cost parameter.</p>
+            <div class="case-chart-grid">
+              <figure class="case-chart">
+                <a href="../thesis/results/estimation_err_rej_ric.jpg"><img src="../thesis/results/estimation_err_rej_ric.jpg" width="690" height="340" loading="lazy" alt="Full-size Riccati rejection-cost plot: estimation error drops sharply by horizon 10 and remains near 10 to the power of −7 for both classes."></a>
+                <figcaption><span>01</span> Riccati · Rejection cost</figcaption>
+              </figure>
+              <figure class="case-chart">
+                <a href="../thesis/results/estimation_err_rej_ham.jpg"><img src="../thesis/results/estimation_err_rej_ham.jpg" width="689" height="340" loading="lazy" alt="Full-size Hamiltonian rejection-cost plot: both classes peak at horizon 10, then estimation error declines through horizon 160."></a>
+                <figcaption><span>02</span> Hamiltonian · Rejection cost</figcaption>
+              </figure>
+              <figure class="case-chart">
+                <a href="../thesis/results/estimation_err_rej_ricc.jpg"><img src="../thesis/results/estimation_err_rej_ricc.jpg" width="690" height="340" loading="lazy" alt="Full-size Riccati waiting-cost plot: estimation error falls below 10 to the power of −6 by horizon 10 and stays roughly flat for both classes."></a>
+                <figcaption><span>03</span> Riccati · Waiting cost</figcaption>
+              </figure>
+              <figure class="case-chart">
+                <a href="../thesis/results/estimation_err_wait_ham.jpg"><img src="../thesis/results/estimation_err_wait_ham.jpg" width="689" height="340" loading="lazy" alt="Full-size Hamiltonian waiting-cost plot: both classes peak at horizon 10 and decline as the horizon increases, with Class 2 showing lower error throughout."></a>
+                <figcaption><span>04</span> Hamiltonian · Waiting cost</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="case-section" id="cost-reduction">
+            <p class="eyebrow case-kicker">03 / Policy comparison</p>
+            <h2>What changed in the simulation?</h2>
+            <p>I ran a counterfactual simulation using the optimized scheduling parameters for two hospitals. The largest estimated cost reduction was 32% at Hospital 1 with Riccati and 62% at Hospital 2 with Hamiltonian.</p>
+            <div class="case-table-wrap" role="region" aria-label="Hospital cost comparison" tabindex="0">
+              <table class="case-table">
+                <caption>Simulated reduction in total scheduling cost</caption>
+                <thead>
+                  <tr><th scope="col">Hospital</th><th scope="col">Riccati approach</th><th scope="col">Hamiltonian approach</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Hospital 1</th><td><strong>32%</strong></td><td>15%</td></tr>
+                  <tr><th scope="row">Hospital 2</th><td>29%</td><td><strong>62%</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="case-note"><strong>How to read these results:</strong> The percentages describe modeled costs under alternative scheduling policies, not observed savings or patient outcomes from a hospital deployment.</p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container case-footer-inner">
+        <a class="case-back" href="../index.html"><span aria-hidden="true">←</span> Back to portfolio</a>
+        <nav class="case-footer-links" aria-label="Contact links">
+          <a href="mailto:parham.moradi@uwaterloo.ca">Email</a>
+          <a href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn</a>
+          <a href="https://github.com/ParhamMoradi98">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

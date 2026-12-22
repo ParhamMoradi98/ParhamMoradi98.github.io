@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An IBM coursework case study by Parham Moradi comparing rainfall prediction models by accuracy, Jaccard index, F1 score, and log loss.">
+    <title>Rainfall Classification | Parham Moradi</title>
+    <link rel="stylesheet" href="../src/styles.css">
+    <link rel="stylesheet" href="../src/case-study.css">
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">PM</span><span>Parham Moradi</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html#projects">Work</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about-me">About</a>
+        </nav>
+        <a class="button button-outline header-cta" href="../Parham_CV.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main-content" class="container case-main" tabindex="-1">
+      <header class="case-hero">
+        <a class="case-back" href="../index.html#projects"><span aria-hidden="true">←</span> Selected work</a>
+        <p class="eyebrow case-kicker">Case study 04 <span aria-hidden="true">/</span> IBM coursework</p>
+        <h1>Comparing models for rainfall prediction</h1>
+        <p class="case-lede">I explored a weather dataset and compared how well different models predicted whether it would rain. The best model depended on which metric mattered.</p>
+        <div class="case-actions">
+          <a class="button button-outline" href="https://www.credly.com/badges/eebcc235-100a-49db-8dd5-a886bb4c4583">View IBM credential <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="case-facts">
+          <div><dt>Prediction task</dt><dd>Rain / no rain</dd></div>
+          <div><dt>Best reported accuracy</dt><dd>83.8% · SVM</dd></div>
+          <div><dt>Best reported F1</dt><dd>0.674772 · Logistic regression</dd></div>
+        </dl>
+      </header>
+
+      <div class="case-layout">
+        <nav class="case-index" aria-label="On this page">
+          <p class="eyebrow">On this page</p>
+          <ol>
+            <li><a href="#project-summary">Project approach</a></li>
+            <li><a href="#project-results">Model results</a></li>
+          </ol>
+        </nav>
+
+        <article class="case-content" aria-label="Rainfall classification case study">
+          <section class="case-section" id="project-summary">
+            <p class="eyebrow case-kicker">01 / Approach</p>
+            <h2>Five methods explored, four results reported</h2>
+            <p>I visualized weather features and explored five algorithms as part of the IBM course: linear regression, logistic regression, k-nearest neighbors, decision tree, and support vector machine. The original classification table reported results for four of them; it did not include a linear regression score.</p>
+          </section>
+
+          <section class="case-section" id="project-results">
+            <p class="eyebrow case-kicker">02 / Evaluation</p>
+            <h2>Accuracy tells only part of the story</h2>
+            <p>SVM led on accuracy at 83.8%, while logistic regression led on both F1 and Jaccard. Decision tree accuracy was 75.4%, the lowest of the four reported models.</p>
+            <div class="case-table-wrap" role="region" aria-label="Rainfall model comparison" tabindex="0">
+              <table class="case-table">
+                <caption>Reported model scores. A dash means no score was reported.</caption>
+                <thead>
+                  <tr><th scope="col">Model</th><th scope="col">Accuracy</th><th scope="col">Jaccard</th><th scope="col">F1 score</th><th scope="col">Log loss</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">KNN</th><td>0.818321</td><td>0.425121</td><td>0.596610</td><td>—</td></tr>
+                  <tr><th scope="row">Decision tree</th><td>0.754198</td><td>0.399254</td><td>0.570667</td><td>—</td></tr>
+                  <tr><th scope="row">Logistic regression</th><td>0.836641</td><td><strong>0.509174</strong></td><td><strong>0.674772</strong></td><td>0.38082</td></tr>
+                  <tr><th scope="row">SVM</th><td><strong>0.838168</strong></td><td>0.506977</td><td>0.672840</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="case-note"><strong>Takeaway:</strong> SVM and logistic regression were nearly tied on overall accuracy. If the goal is to identify rainy days while limiting false alarms, the F1 and Jaccard scores favor logistic regression in this comparison.</p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container case-footer-inner">
+        <a class="case-back" href="../index.html"><span aria-hidden="true">←</span> Back to portfolio</a>
+        <nav class="case-footer-links" aria-label="Contact links">
+          <a href="mailto:parham.moradi@uwaterloo.ca">Email</a>
+          <a href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn</a>
+          <a href="https://github.com/ParhamMoradi98">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

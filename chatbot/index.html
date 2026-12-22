@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="See how Parham Moradi’s YouTube chatbot indexes public channel content and retrieves relevant passages, with backend and interface demos.">
+    <title>YouTube Channel Chatbot | Parham Moradi</title>
+    <link rel="stylesheet" href="../src/styles.css">
+    <link rel="stylesheet" href="../src/case-study.css">
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">PM</span><span>Parham Moradi</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html#projects">Work</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about-me">About</a>
+        </nav>
+        <a class="button button-outline header-cta" href="../Parham_CV.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main-content" class="container case-main" tabindex="-1">
+      <header class="case-hero">
+        <a class="case-back" href="../index.html#projects"><span aria-hidden="true">←</span> Selected work</a>
+        <p class="eyebrow case-kicker">Case study 02 <span aria-hidden="true">/</span> Applied NLP</p>
+        <h1>Searching a YouTube channel by asking a question</h1>
+        <p class="case-lede">I built a chatbot that uses video titles, descriptions, and available captions to answer questions across a public YouTube channel’s archive.</p>
+        <div class="case-actions">
+          <a class="button button-outline" href="https://github.com/ParhamMoradi98/chatbot_passage">View source on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="case-facts">
+          <div><dt>Data source</dt><dd>YouTube Data API</dd></div>
+          <div><dt>Search index</dt><dd>FAISS</dd></div>
+          <div><dt>Answer pipeline</dt><dd>LangChain + Transformers</dd></div>
+        </dl>
+      </header>
+
+      <div class="case-layout">
+        <nav class="case-index" aria-label="On this page">
+          <p class="eyebrow">On this page</p>
+          <ol>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#backend-demo">Backend demo</a></li>
+            <li><a href="#chatbot-demo">Chatbot demo</a></li>
+          </ol>
+        </nav>
+
+        <article class="case-content" aria-label="YouTube chatbot case study">
+          <section class="case-section" id="how-it-works">
+            <p class="eyebrow case-kicker">01 / Retrieval pipeline</p>
+            <h2>From channel URL to searchable passages</h2>
+            <p>Finding where someone mentioned a topic can mean scrubbing through several videos. The chatbot retrieves relevant passages before generating an answer, so users can ask about speakers, key topics, or specific mentions across videos.</p>
+            <ol class="case-process">
+              <li><strong>Collect</strong><span>Fetch titles and descriptions using the YouTube Data API and incorporate captions where available.</span></li>
+              <li><strong>Index</strong><span>Split the text into passages and use FAISS to find matches by meaning, even without an exact keyword match.</span></li>
+              <li><strong>Answer</strong><span>Use LangChain and Hugging Face Transformers in a retrieval-augmented generation pipeline that answers from the matched passages.</span></li>
+            </ol>
+          </section>
+
+          <section class="case-section" id="backend-demo">
+            <p class="eyebrow case-kicker">02 / Recorded walkthrough</p>
+            <h2>Backend demonstration</h2>
+            <p>A walkthrough of the original project’s installation, configuration, and server startup.</p>
+            <figure class="case-video">
+              <video controls playsinline preload="metadata" width="1336" height="720" aria-label="Backend setup walkthrough">
+                <source src="../chatbot/Backend.mp4" type="video/mp4">
+                Your browser does not support embedded video. <a href="../chatbot/Backend.mp4">Open the backend demo MP4.</a>
+              </video>
+              <figcaption><a href="../chatbot/Backend.mp4">Open backend video (MP4) <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+          </section>
+
+          <section class="case-section" id="chatbot-demo">
+            <p class="eyebrow case-kicker">03 / Recorded walkthrough</p>
+            <h2>Chatbot demonstration</h2>
+            <p>See how a user asks a question in the interface and how the chatbot presents the resulting answer.</p>
+            <figure class="case-video">
+              <video controls playsinline preload="metadata" width="1908" height="882" aria-label="Chatbot interface walkthrough">
+                <source src="../chatbot/Chatbot.mp4" type="video/mp4">
+                Your browser does not support embedded video. <a href="../chatbot/Chatbot.mp4">Open the chatbot demo MP4.</a>
+              </video>
+              <figcaption><a href="../chatbot/Chatbot.mp4">Open chatbot video (MP4) <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container case-footer-inner">
+        <a class="case-back" href="../index.html"><span aria-hidden="true">←</span> Back to portfolio</a>
+        <nav class="case-footer-links" aria-label="Contact links">
+          <a href="mailto:parham.moradi@uwaterloo.ca">Email</a>
+          <a href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn</a>
+          <a href="https://github.com/ParhamMoradi98">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
