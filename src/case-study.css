@@ -330,6 +330,18 @@
   font-weight: 600;
 }
 
+.case-table-card .case-table th:first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  background-color: var(--paper);
+  box-shadow: 1px 0 var(--line);
+}
+
+.case-table-card .case-table thead th:first-child {
+  background-color: var(--olive);
+  box-shadow: 1px 0 #738176;
+}
+
 .case-table tbody td strong {
   color: var(--accent);
 }
