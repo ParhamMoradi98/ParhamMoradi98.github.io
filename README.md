@@ -19,3 +19,7 @@ npm run dev
 - `src/` contains the shared and case-study styles; `public/` contains the original portfolio media and PDF.
 - Publish **`dist/`**, the output of `npm run build`, to a static host. The build uses relative paths and does not require Flask, Heroku, API keys, or a database.
 - The homepage’s quick answers are maintained in the HTML and work without JavaScript or a third-party API. The separate YouTube assistant project still includes its original demos and a source link.
+
+## GitHub Pages
+
+For branch-based publishing, push the **contents** of `dist/` to the branch and folder selected under the repository’s **Settings → Pages**, so `index.html` is at the root of the published site. Keep `dist/.nojekyll` alongside it: GitHub Pages should serve the already-built files as-is. The source checkout alone is not the deployable output.
