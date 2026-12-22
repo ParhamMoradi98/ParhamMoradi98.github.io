@@ -1,133 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Parham Moradi - Rainfall Classification Project</title>
-  <link rel="stylesheet" href="../css/styles.css">
-  <link rel="stylesheet" href="../thesis/thesis_styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-  <script src="../js/scripts.js"></script>
-</head>
-<body>
-  <div class="chat-title">
-    <h2>Ask anything about my background from 
-      <span class="highlighted-text">DeepSeek API chatbot</span>
-    </h2>
-  </div>
-  
-  <div id="chat-container">
-    <div id="chat-messages"></div>
-    <div class="chat-input-container">
-      <input id="user-input" type="text" placeholder="Ask about my background...">
-      <button id="send-button">
-        <i class="fas fa-globe"></i> Send!
-      </button>
-    </div>
-  </div>
-  
-  <div class="container">
-    <aside class="sidebar">
-      <a href="../index.html">
-        <img src="../github_pic.jpg" alt="Parham Moradi" class="profile-pic">
-      </a>
-      <a href="../index.html">
-        <h2>Parham Moradi</h2>
-      </a>
-      <ul class="social-links">
-        <li><a href="mailto:parham.moradi@uwaterloo.ca">Email</a></li>
-        <li><a href="tel:+16475133618">Phone</a></li>
-        <li><a href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn</a></li>
-        <li><a href="https://github.com/ParhamMoradi98">GitHub</a></li>
-      </ul>
-      <div class="cv-section">
-        <a href="../Parham_CV.pdf" target="_blank" class="cv-link">Summarized CV</a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An IBM coursework case study by Parham Moradi comparing rainfall prediction models by accuracy, Jaccard index, F1 score, and log loss.">
+    <title>Rainfall Classification | Parham Moradi</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" crossorigin href="../assets/styles-zrUAUc80.css">
+    <link rel="stylesheet" crossorigin href="../assets/case-study-DhD7fUgj.css">
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">PM</span><span>Parham Moradi</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../index.html#projects">Work</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about-me">About</a>
+        </nav>
+        <a class="button button-outline header-cta" href="../Parham_CV.pdf">Résumé <span aria-hidden="true">↗</span></a>
       </div>
-      <nav class="nav-links">
-        <a href="../index.html#about-me">About Me</a>
-        <div class="menu">
-          <a href="../index.html#skills">Skills</a>
-          <ul class="submenu">
-            <li><a href="../index.html#programming-frameworks">Programming & Frameworks</a></li>
-            <li><a href="../index.html#data-ai-techniques">Data & AI Techniques</a></li>
-            <li><a href="../index.html#tools-technologies">Tools & Technologies</a></li>
-            <li><a href="../index.html#operating-systems">Operating Systems and Subsystems</a></li>
-          </ul>
+    </header>
+
+    <main id="main-content" class="container case-main" tabindex="-1">
+      <header class="case-hero">
+        <a class="case-back" href="../index.html#projects"><span aria-hidden="true">←</span> Selected work</a>
+        <p class="eyebrow case-kicker">Case study 04 <span aria-hidden="true">/</span> IBM coursework</p>
+        <h1>Comparing models for rainfall prediction</h1>
+        <p class="case-lede">I explored a weather dataset and compared how well different models predicted whether it would rain. The best model depended on which metric mattered.</p>
+        <div class="case-actions">
+          <a class="button button-outline" href="https://www.credly.com/badges/eebcc235-100a-49db-8dd5-a886bb4c4583">View IBM credential <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="menu">
-          <a href="../index.html#projects">Projects</a>
-          <ul class="submenu">
-            <li><a href="index.html"><strong>Rainfall Classification Project</strong></a></li>
-            <li><a href="../index.html#scalable-ml-api">Scalable ML API</a></li>
-            <li><a href="../index.html#rainfall-classification">Rainfall Classification</a></li>
-          </ul>
-        </div>
-      </nav>
-    </aside>
-    
-    <main>
-      <section id="project-summary">
-        <h2>Rainfall Classification and Accuracy Analysis</h2>
-        <p>
-          <strong>Project Description:</strong><br>
-          Rainfall Classification and Accuracy Analysis (IBM Course)
-          <a href="https://www.credly.com/badges/eebcc235-100a-49db-8dd5-a886bb4c4583" class="info-button">
-            <i class="fas fa-hand-point-right"></i>
-            <span>View the Certificate</span>
-          </a>
-          <br>
-          • Analyzed patterns in a rainfall dataset and visualized key features.<br>
-          • Implemented five machine learning algorithms—including Linear and Logistic Regression, K-Nearest Neighbors, Decision Trees, and SVM—each achieving over 80% accuracy.
-        </p>
-      </section>
-      
-      <section id="project-results">
-        <h2>Results</h2>
-        <table border="1">
-          <tr>
-            <th>Model</th>
-            <th>Accuracy</th>
-            <th>Jaccard Index</th>
-            <th>F1-Score</th>
-            <th>LogLoss</th>
-          </tr>
-          <tr>
-            <td>KNN</td>
-            <td>0.818321</td>
-            <td>0.425121</td>
-            <td>0.596610</td>
-            <td></td>
-          </tr>
-          <tr>
-            <td>Decision Tree</td>
-            <td>0.754198</td>
-            <td>0.399254</td>
-            <td>0.570667</td>
-            <td></td>
-          </tr>
-          <tr>
-            <td>Logistic Regression</td>
-            <td>0.836641</td>
-            <td>0.509174</td>
-            <td>0.674772</td>
-            <td>0.38082</td>
-          </tr>
-          <tr>
-            <td>SVM</td>
-            <td>0.838168</td>
-            <td>0.506977</td>
-            <td>0.672840</td>
-            <td></td>
-          </tr>
-        </table>
-      </section>
+        <dl class="case-facts">
+          <div><dt>Prediction task</dt><dd>Rain / no rain</dd></div>
+          <div><dt>Best reported accuracy</dt><dd>83.8% · SVM</dd></div>
+          <div><dt>Best reported F1</dt><dd>0.674772 · Logistic regression</dd></div>
+        </dl>
+      </header>
+
+      <div class="case-layout">
+        <nav class="case-index" aria-label="On this page">
+          <p class="eyebrow">On this page</p>
+          <ol>
+            <li><a href="#project-summary">Project approach</a></li>
+            <li><a href="#project-results">Model results</a></li>
+          </ol>
+        </nav>
+
+        <article class="case-content" aria-label="Rainfall classification case study">
+          <section class="case-section" id="project-summary">
+            <p class="eyebrow case-kicker">01 / Approach</p>
+            <h2>Five methods explored, four results reported</h2>
+            <p>I visualized weather features and explored five algorithms as part of the IBM course: linear regression, logistic regression, k-nearest neighbors, decision tree, and support vector machine. The original classification table reported results for four of them; it did not include a linear regression score.</p>
+          </section>
+
+          <section class="case-section" id="project-results">
+            <p class="eyebrow case-kicker">02 / Evaluation</p>
+            <h2>Accuracy tells only part of the story</h2>
+            <p>SVM led on accuracy at 83.8%, while logistic regression led on both F1 and Jaccard. Decision tree accuracy was 75.4%, the lowest of the four reported models.</p>
+            <div class="case-table-card">
+              <p class="case-table-caption" id="model-score-caption">Reported model scores. A dash means no score was reported.</p>
+              <div class="case-table-wrap" role="region" aria-label="Rainfall model comparison" tabindex="0">
+                <table class="case-table" aria-labelledby="model-score-caption">
+                  <thead>
+                    <tr><th scope="col">Model</th><th scope="col">Accuracy</th><th scope="col">Jaccard</th><th scope="col">F1 score</th><th scope="col">Log loss</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">KNN</th><td>0.818321</td><td>0.425121</td><td>0.596610</td><td>—</td></tr>
+                    <tr><th scope="row">Decision tree</th><td>0.754198</td><td>0.399254</td><td>0.570667</td><td>—</td></tr>
+                    <tr><th scope="row">Logistic regression</th><td>0.836641</td><td><strong>0.509174</strong></td><td><strong>0.674772</strong></td><td>0.38082</td></tr>
+                    <tr><th scope="row">SVM</th><td><strong>0.838168</strong></td><td>0.506977</td><td>0.672840</td><td>—</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <p class="case-note"><strong>Takeaway:</strong> SVM and logistic regression were nearly tied on overall accuracy. If the goal is to identify rainy days while limiting false alarms, the F1 and Jaccard scores favor logistic regression in this comparison.</p>
+          </section>
+        </article>
+      </div>
     </main>
-  </div>
-  
-  <footer>
-    <p>&copy; 2024 Parham Moradi. All rights reserved.</p>
-  </footer>
-</body>
+
+    <footer class="site-footer">
+      <div class="container case-footer-inner">
+        <a class="case-back" href="../index.html"><span aria-hidden="true">←</span> Back to portfolio</a>
+        <nav class="case-footer-links" aria-label="Contact links">
+          <a href="mailto:parham.moradi@uwaterloo.ca">Email</a>
+          <a href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn</a>
+          <a href="https://github.com/ParhamMoradi98">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>

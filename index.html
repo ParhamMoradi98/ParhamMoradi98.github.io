@@ -1,217 +1,241 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Parham Moradi - Portfolio</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-  <script src="js/scripts.js"></script>
-</head>
-<body>
-  <div class="chat-title">
-    <h2>Ask anything about my background from 
-      <span class="highlighted-text">DeepSeek API chatbot</span>
-    </h2>
-  </div>
-  
-  <div id="chat-container">
-    <div id="chat-messages"></div>
-    <div class="chat-input-container">
-      <input id="user-input" type="text" placeholder="Ask about my background...">
-      <button id="send-button">
-        <i class="fas fa-globe"></i> Send!
-      </button>
-    </div>
-  </div>
-  
-  <div class="wrapper">
-    <div class="container">
-      <aside class="sidebar">
-        <a href="index.html">
-          <img src="github_pic.jpg" alt="Parham Moradi" class="profile-pic">
-        </a>
-        <a href="index.html">
-          <h2>Parham Moradi</h2>
-        </a>
-        <ul class="social-links">
-          <li><a href="mailto:parham.moradi@uwaterloo.ca">Email</a></li>
-          <li><a href="tel:+16475133618">Phone</a></li>
-          <li><a href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn</a></li>
-          <li><a href="https://github.com/ParhamMoradi98">GitHub</a></li>
-        </ul>
-        <div class="cv-section">
-          <a href="Parham_CV.pdf" target="_blank" class="cv-link">Summarized CV</a>
-        </div>
-    
-        <nav class="nav-links">
-          <a href="#about-me">About Me</a>
-          <div class="menu">
-            <a href="#skills">Skills</a>
-            <ul class="submenu">
-              <li><a href="#programming-frameworks">Programming & Frameworks</a></li>
-              <li><a href="#data-ai-techniques">Data & AI Techniques</a></li>
-              <li><a href="#tools-technologies">Tools & Technologies</a></li>
-              <li><a href="#operating-systems">Operating Systems and Subsystems</a></li>
-            </ul>
-          </div>
-          <div class="menu">
-            <a href="#projects">Projects</a>
-            <ul class="submenu">
-              <li><a href="chatbot/index.html">YouTube API Chatbot</a></li>
-              <li><a href="thesis/index.html">Thesis project</a></li>
-              <li><a href="#scalable-ml-api">Scalable ML API</a></li>
-              <li><a href="#rainfall-classification">Rainfall Classification</a></li>
-            </ul>
-          </div>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f0">
+    <meta name="description" content="Parham Moradi is a data engineer at EQ Bank working on production ETL in Microsoft Fabric and Azure Synapse, with prior Azure migration experience at TCS supporting CIBC.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Parham Moradi — Cloud Data Engineering &amp; Applied ML">
+    <meta property="og:description" content="Production ETL at EQ Bank, Azure data migrations, and applied machine learning.">
+    <link rel="icon" href="./mark.svg" type="image/svg+xml">
+    <title>Parham Moradi — Cloud Data Engineering &amp; Applied ML</title>
+    <link rel="stylesheet" crossorigin href="./assets/styles-zrUAUc80.css">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#top"><span class="wordmark-icon" aria-hidden="true">PM</span><span>Parham Moradi</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#projects">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#about-me">About</a>
         </nav>
-      </aside>
-      
-      <main>
-        <section id="about-me">
-          <h2>About Me!</h2>
-          <p>A strategic problem-solver who excels at translating mathematical concepts into practical solutions.</p>
-          <p>A skilled Data Scientist and Machine Learning Engineer with a strong background in AI, Optimization, Quantitative Analysis, and Mathematical Modeling.</p>
-          <p>
-            <strong>Master's Degree: Management and Data Sciences, University of Waterloo 
-              <a href="thesis/index.html" class="info-button">
-                <i class="fas fa-hand-point-right"></i>
-                <span>More Information</span>
-              </a>
-            </strong>
-            <br>
-            <em>Sept. 2021 - Feb. 2024</em>, Waterloo, Canada
-          </p>
-          <p>
-            <strong>Bachelor's Degree: B.Sc. in Computer Science & B.Sc. in Electrical Engineering, Sharif University of Technology</strong>
-            <br>
-            <em>Sept. 2016 - Sept. 2021</em>, Tehran, Iran
-          </p>
-        </section>
-        
-        <section id="experience">
-          <h2>Experiences</h2>
-          <ul>
+        <a class="button button-outline header-cta" href="./Parham_CV.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="container hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Cloud Data Engineering &amp; Applied ML</p>
+          <h1 id="hero-title">Data pipelines for <em>real decisions.</em></h1>
+          <p class="hero-intro">I’m Parham Moradi, a data engineer at EQ Bank. I build and run production pipelines in Microsoft Fabric and Azure Synapse, from ingesting raw data to preparing it for reporting. Previously, I led Azure migration work at TCS supporting CIBC.</p>
+          <div class="actions">
+            <a class="button button-solid" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-text" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <figure class="portrait-card">
+          <div class="portrait-frame">
+            <img src="./github_pic.jpg" alt="Parham Moradi outdoors overlooking an autumn forest" width="1024" height="1024" fetchpriority="high">
+            <span class="portrait-mark" aria-hidden="true">+</span>
+          </div>
+          <figcaption class="portrait-caption"><span><span class="signal" aria-hidden="true"></span> PARHAM MORADI</span><span>CANADA</span></figcaption>
+        </figure>
+
+        <dl class="highlights">
+          <div><dt>Azure migrations · TCS / CIBC</dt><dd><strong>5+</strong> migrations delivered to production</dd></div>
+          <div><dt>LLM evaluation</dt><dd><strong>10</strong> models benchmarked</dd></div>
+          <div><dt>Healthcare research</dt><dd><strong>15</strong> Canadian hospital collaborators</dd></div>
+        </dl>
+      </section>
+
+      <section class="container section" id="projects" aria-labelledby="projects-title">
+        <div class="section-head">
+          <div><p class="eyebrow"><span class="index">01 /</span> Portfolio</p><h2 id="projects-title">Selected work<span class="period">.</span></h2></div>
+          <p>Research, prototypes, and tools for putting machine learning to work.</p>
+        </div>
+        <div class="work-grid">
+          <article class="project">
+            <div class="project-art art-research" aria-hidden="true">
+              <span class="art-label">FIG 01 / PATIENT SCHEDULING</span>
+              <svg viewBox="0 0 520 156" fill="none">
+                <path d="M66 116H456M66 84H456M66 52H456M98 28V133M163 28V133M228 28V133M293 28V133M358 28V133M423 28V133" stroke="#fff" opacity=".14"/>
+                <path d="M67 115C115 113 135 106 164 93S201 55 228 62 266 107 294 95 330 38 357 47 395 72 424 51l31-19" stroke="#f1c28e" stroke-width="2.5"/>
+                <path d="M67 122C123 123 143 119 165 114s42-26 64-24 43 23 66 16 40-28 62-27 44 14 67 5l31-12" stroke="#9bc5aa" stroke-width="2" stroke-dasharray="4 5"/>
+                <g fill="#f1c28e" stroke="#244137" stroke-width="2"><circle cx="164" cy="93" r="5"/><circle cx="228" cy="62" r="5"/><circle cx="294" cy="95" r="5"/><circle cx="357" cy="47" r="5"/><circle cx="424" cy="51" r="5"/></g>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">01 / Research · University of Waterloo</p>
+              <h3><a href="./thesis/index.html">Data-driven patient scheduling <span aria-hidden="true">↗</span></a></h3>
+              <p>Used inverse reinforcement learning to infer how hospitals weigh patient waits against rejections, then compared alternative scheduling policies in simulation.</p>
+              <ul class="tags" aria-label="Methods"><li>Inverse RL</li><li>Optimization</li><li>Healthcare</li></ul>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-art art-retrieval" aria-hidden="true">
+              <span class="art-label">FIG 02 / VIDEO RETRIEVAL</span>
+              <svg viewBox="0 0 520 156" fill="none">
+                <path d="M190 81h38m65 0h38" stroke="#9b523a" stroke-width="2" stroke-dasharray="4 5"/>
+                <rect x="76" y="46" width="114" height="70" rx="7" stroke="#9b523a" stroke-width="2"/>
+                <path d="M124 66l24 15-24 15V66Z" fill="#9b523a"/>
+                <rect x="228" y="49" width="65" height="64" rx="10" fill="#9b523a"/>
+                <g fill="#f7e5d4"><circle cx="247" cy="68" r="3"/><circle cx="274" cy="68" r="3"/><circle cx="260" cy="81" r="3"/><circle cx="247" cy="94" r="3"/><circle cx="274" cy="94" r="3"/></g>
+                <rect x="331" y="46" width="114" height="70" rx="7" stroke="#9b523a" stroke-width="2"/>
+                <path d="M348 67h78m-78 14h59m-59 14h69" stroke="#9b523a" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">02 / Applied AI · Demo</p>
+              <h3><a href="./chatbot/index.html">YouTube research assistant <span aria-hidden="true">↗</span></a></h3>
+              <p>Turned public video captions, titles, and descriptions into a searchable collection, so viewers can ask questions across a channel’s videos.</p>
+              <ul class="tags" aria-label="Methods"><li>Retrieval-augmented generation</li><li>FAISS</li><li>Flask</li></ul>
+            </div>
+          </article>
+          <article class="project" id="scalable-ml-api">
+            <div class="project-art art-api" aria-hidden="true">
+              <span class="art-label">FIG 03 / MODEL TRAINING</span>
+              <svg viewBox="0 0 520 156" fill="none">
+                <path d="M95 81h330" stroke="#53634d" stroke-width="2" stroke-dasharray="5 6"/>
+                <g fill="#dbe4d3" stroke="#53634d" stroke-width="2"><rect x="100" y="55" width="75" height="52" rx="6"/><rect x="222" y="55" width="75" height="52" rx="6"/><rect x="345" y="55" width="75" height="52" rx="6"/></g>
+                <path d="M120 73h35m-35 8h35m-35 8h35M242 91l8-10 7 4 13-15 7 4m93 8 8 8 16-18" stroke="#3b513e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">03 / Engineering · Open source</p>
+              <h3><a href="https://github.com/ParhamMoradi98/FastAPI--ML--Microservice">Machine learning API <span aria-hidden="true">↗</span></a></h3>
+              <p>Built an AutoML microservice that lets non-specialists train candidate models and save the best performer through an API.</p>
+              <ul class="tags" aria-label="Methods"><li>FastAPI</li><li>AutoML</li><li>Python</li></ul>
+            </div>
+          </article>
+          <article class="project" id="rainfall-classification">
+            <div class="project-art art-rain" aria-hidden="true">
+              <span class="art-label">FIG 04 / CLASSIFIER COMPARISON</span>
+              <svg viewBox="0 0 520 156" fill="none">
+                <path d="M96 115h328m-328-26h328M96 63h328M96 37h328" stroke="#9fbed2" opacity=".32"/>
+                <path d="M116 115V52h54v63m22 0V65h54v50m22 0V47h54v68m22 0V45h54v70" fill="#91b8cb" opacity=".8"/>
+                <path d="M96 115h328" stroke="#e1eff5" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">04 / Data analysis · IBM coursework</p>
+              <h3><a href="./IBM/index.html">Rainfall classification <span aria-hidden="true">↗</span></a></h3>
+              <p>Compared classifiers on rainfall data. SVM led on accuracy at 83.8%, while logistic regression had the highest F1 score.</p>
+              <ul class="tags" aria-label="Methods"><li>Classification</li><li>scikit-learn</li><li>Model evaluation</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience-band" id="experience" aria-labelledby="experience-title">
+        <div class="container section split">
+          <div>
+            <p class="eyebrow"><span class="index">02 /</span> Experience</p>
+            <h2 id="experience-title">Where I’ve<br>worked<span class="period">.</span></h2>
+          </div>
+          <ol class="timeline">
+            <li id="eq-bank">
+              <p class="eyebrow">Jun 2026–Present</p>
+              <h3>Data Engineer</h3>
+              <p class="organization">EQ Bank</p>
+              <p>I own production ETL pipelines in Azure Synapse Analytics and Microsoft Fabric. I build medallion architectures that ingest raw data (Bronze), clean and transform it (Silver), and prepare curated datasets for business reports and semantic models (Gold).</p>
+              <p>I design monitoring that tracks load status and flags failures at each stage. I’m building automated recovery with a target of resolving 90% of data load issues without manual intervention.</p>
+            </li>
+            <li id="tcs-cibc">
+              <p class="eyebrow">Sep 2025–Jun 2026</p>
+              <h3>Cloud Data Engineer</h3>
+              <p class="organization">TCS · CIBC engagement</p>
+              <p>Delivered 5+ enterprise data migrations to production on Azure, leading development on two and contributing as a developer on three. Orchestrated financial data pipelines in Azure Data Factory, automated pipeline tasks with Azure Functions, and built PySpark and SQL transformations in Databricks.</p>
+              <p>Used SQL and Informatica to validate data throughout the migration. Worked with QA, business systems analysts, and platform teams to resolve pipeline and runtime issues and support deployed workloads.</p>
+            </li>
             <li id="doctly-ai">
-              <p>
-                <strong>AI/ML Product Analyst - <a href="https://doctly.ai" target="_blank">Doctly.ai</a></strong> (2025–Present)
-                <br>
-              </p>
-              <ul>
-                <li>Designed a PDF/photo-to-Markdown benchmarking framework to evaluate generative AI extraction performance.</li>
-                <li>Engineered a robust evaluation tool (<em>testmark</em>) measuring throughput, latency, token usage, and accuracy across 10+ LLMs.</li>
-              </ul>
+              <p class="eyebrow">Feb–Sep 2025</p>
+              <h3>AI / Data Scientist</h3>
+              <p class="organization"><a href="https://doctly.ai/">Doctly.ai <span aria-hidden="true">↗</span></a></p>
+              <p>Built <em>testmark</em> to benchmark how well 10 LLMs convert PDFs and photos to Markdown across 1,000+ documents. Tracked accuracy, throughput, latency, and token usage; Doctly’s agent achieved 91%+ extraction accuracy in that benchmark.</p>
             </li>
-
             <li id="uwaterloo">
-              <p>
-                <strong>Data Scientist (Research Assistant) - University of Waterloo</strong> (2021–2024) <a href="thesis/index.html" class="info-button">
-                  <i class="fas fa-hand-point-right"></i>
-                  <span>More Information</span>
-                </a>
-                <br>
-              </p>
-              <ul>
-                <li>Collaborated with 15 Canadian hospitals to optimize healthcare data workflows.</li>
-                <li>Utilized causal inferences, hypothesis testing, and simulation analysis to reduce waiting times by 30% and improve decision-making by 70%.</li>
-              </ul>
+              <p class="eyebrow">2021–2024</p>
+              <h3>Data Scientist · Research Assistant</h3>
+              <p class="organization">University of Waterloo</p>
+              <p>Collaborated with 15 Canadian hospitals and used statistical testing and simulation to study scheduling decisions and evaluate alternatives.</p>
             </li>
-
-            <!-- RastakMS -->
             <li id="rastakms">
-              <p>
-                <strong>Data Analytics Intern - RastakMS</strong> (2020)
-                <br>
-              </p>
-              <ul>
-                <li>Conducted research on demand planning and probability of default for a blockchain-based “Carchain” project.</li>
-              </ul>
+              <p class="eyebrow">2020</p>
+              <h3>Data Analytics Intern</h3>
+              <p class="organization">RastakMS</p>
+              <p>Researched demand planning and probability of default for the Carchain project.</p>
             </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="container section split" id="about-me" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow"><span class="index">03 /</span> About</p>
+          <h2 id="about-title">My background<span class="period">.</span></h2>
+          <p class="about-intro">My background spans computer science, electrical engineering, and management science. I bring the same attention to data quality to production migrations that I bring to experiments and model evaluation.</p>
+          <ul class="education" aria-label="Education">
+            <li><strong>University of Waterloo</strong><span>Master’s · Management and Data Sciences</span></li>
+            <li><strong>Sharif University of Technology</strong><span>B.Sc. · Computer Science &amp; Electrical Engineering</span></li>
           </ul>
-        </section>
+        </div>
+        <div class="skills" id="skills">
+          <h3>Methods &amp; tools</h3>
+          <dl>
+            <div id="azure-data-engineering"><dt>Data platforms</dt><dd>Microsoft Fabric, Azure Synapse Analytics, Azure Data Factory, Azure Databricks, Azure Data Lake Storage, Azure Functions, Informatica</dd></div>
+            <div id="production-etl"><dt>Production ETL</dt><dd>Medallion architecture, load monitoring, automated recovery, semantic modeling, and reporting</dd></div>
+            <div id="programming-frameworks"><dt>Programming &amp; ML</dt><dd>Python, SQL, PySpark, pandas, PyTorch, TensorFlow, scikit-learn</dd></div>
+            <div id="data-ai-techniques"><dt>Data &amp; AI</dt><dd>LLM evaluation, transformers, retrieval, reinforcement learning, optimization</dd></div>
+            <div id="tools-technologies"><dt>Engineering</dt><dd>FastAPI, Flask, FAISS, LangChain, Docker, Kubernetes, CI/CD</dd></div>
+            <div id="operating-systems"><dt>Environments</dt><dd>Ubuntu, WSL, Windows</dd></div>
+          </dl>
+        </div>
+      </section>
 
+      <section class="container quick-answers" aria-labelledby="answers-title">
+        <div>
+          <p class="eyebrow"><span class="index">04 /</span> Quick answers</p>
+          <h2 id="answers-title">Get to know my work<span class="period">.</span></h2>
+          <p>Pick a question to find the relevant project or experience.</p>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>What do you work on now?</summary>
+            <p>In my <a href="#eq-bank">current role at EQ Bank</a>, I run production ETL in Microsoft Fabric and Azure Synapse. I build pipelines that turn raw data into reporting datasets and add monitoring and automated recovery so failed loads need less manual work.</p>
+          </details>
+          <details>
+            <summary>What have you built with LLMs?</summary>
+            <p>I built <em>testmark</em> to benchmark how accurately and efficiently LLMs extract text and structure from documents. I also built a <a href="./chatbot/index.html">YouTube research assistant</a> using retrieval over video metadata and captions.</p>
+          </details>
+          <details>
+            <summary>What was your Waterloo thesis about?</summary>
+            <p>I used inverse reinforcement learning to estimate the trade-offs behind hospital scheduling decisions. The <a href="./thesis/index.html">thesis case study</a> walks through the methods, charts, and counterfactual results.</p>
+          </details>
+          <details>
+            <summary>Where can I see your code or résumé?</summary>
+            <p>Browse my <a href="https://github.com/ParhamMoradi98">GitHub profile</a> for project code or open my <a href="./Parham_CV.pdf">PDF résumé</a> for a summary of my experience.</p>
+          </details>
+        </div>
+      </section>
+    </main>
 
-        <section id="projects">
-          <h2>Projects</h2>
-          <ul>
-            <li>
-              <p>
-                <strong>Thesis project:</strong> Explore my master’s thesis work on data-driven patient scheduling with AI and reinforcement learning. 
-                <a href="thesis/index.html" class="info-button">
-                  <i class="fas fa-hand-point-right"></i>
-                  <span>More Information</span>
-                </a>
-              </p>
-            </li>
-            <li>
-              <li>
-                <p>
-
-
-                  <strong>YouTube API Chatbot:</strong> A chatbot to automatically extract and process video content from any public channel, using efficient information retrieval.
-                  Extracted all video titles, descriptions, and captions from a given YouTube channel URL using the YouTube Data API.
-                           <a href="chatbot/index.html" class="info-button">
-                    <i class="fas fa-hand-point-right"></i>
-                    <span>More Information</span>
-                  </a>
-                </p>
-              </li>
-              <li>
-
-              <strong>Scalable Machine Learning API:</strong> User-friendly Auto ML API for non-experts to train models and save best-performing models.
-              <a href="https://github.com/ParhamMoradi98/FastAPI--ML--Microservice" class="info-button">
-                <i class="fas fa-hand-point-right"></i>
-                <span>GitHub Repo</span>
-              </a>
-            </li>
-            <li>
-              <strong>Rainfall Classification:</strong> Analyzed rainfall patterns and achieved over 80% accuracy using five ML algorithms.
-              <a href="IBM/index.html" class="info-button">
-                <i class="fas fa-hand-point-right"></i>
-                <span>More Information</span>
-              </a>
-            </li>
-          </ul>
-        </section>
-        
-        <section id="skills">
-          <h2>Skills</h2>
-          <ul class="skills-list">
-            <li id="programming-frameworks">
-              <strong>Programming & Frameworks:</strong> 
-              Python, SQL, TensorFlow, scikit-learn, PyTorch, Pandas, Seaborn
-            </li>
-            <li id="data-ai-techniques">
-              <strong>Data & AI Techniques:</strong> 
-              Transformers, NLP, Chunking, RL, Optimization, Data Modeling, Predictive AI
-            </li>
-            <li id="tools-technologies">
-              <strong>Tools & Technologies:</strong> 
-              Langchain, Heroku, Flask, Faiss, Docker, Kubernetes, CI/CD, SQLite
-            </li>
-            <li id="operating-systems">
-              <strong>Operating Systems and Subsystems:</strong> 
-              Ubuntu, WSL, Windows
-            </li>
-          </ul>
-        </section>
-        
-        <!-- Optional Cover Letter Section (currently commented out) -->
-        <!--
-        <section id="cover-letter">
-          <h2>Cover Letter</h2>
-          <p>... Cover letter content ...</p>
-        </section>
-        -->
-        
-      </main>
-    </div>
-    
-    <footer>
-      <p>&copy; 2024 Parham Moradi. All rights reserved.</p>
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-main">
+          <div><p class="eyebrow">Contact</p><h2>Let’s talk<span class="period">.</span></h2><p>Have a project or role in mind? I’d like to hear about it.</p></div>
+          <div class="actions footer-actions">
+            <a class="button button-light" href="mailto:parham.moradi@uwaterloo.ca">Email me <span aria-hidden="true">↗</span></a>
+            <a class="button button-footer" href="https://www.linkedin.com/in/parham-moradi-132443156/">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="button button-footer" href="https://github.com/ParhamMoradi98">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="footer-bottom"><span>Parham Moradi · Portfolio</span><a href="#top">Back to top ↑</a></div>
+      </div>
     </footer>
-  </div>
-</body>
+  </body>
 </html>
