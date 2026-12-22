@@ -277,12 +277,22 @@
   font: 0.72rem / 1 var(--mono);
 }
 
+.case-table-card,
 .case-table-wrap {
   max-width: 100%;
-  overflow: auto;
   margin-top: 1.5rem;
   border: 1px solid var(--line);
   border-radius: 0.75rem;
+}
+
+.case-table-wrap {
+  overflow: auto;
+}
+
+.case-table-card .case-table-wrap {
+  margin: 0;
+  border: 0;
+  border-radius: 0 0 0.7rem 0.7rem;
 }
 
 .case-table {
@@ -292,10 +302,12 @@
   font-variant-numeric: tabular-nums;
 }
 
-.case-table caption {
+.case-table caption,
+.case-table-caption {
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--line);
   color: var(--muted);
+  font-size: 0.9rem;
   text-align: left;
 }
 

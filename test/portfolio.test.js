@@ -34,6 +34,7 @@ for (const [page, nodes] of docs) {
   });
 
   test(`${page} has working local links and media when mounted in a subdirectory`, async () => {
+    assert.ok(nodes.some((node) => node.tagName === "link" && attribute(node, "rel") === "icon"));
     const localRefs = nodes.flatMap((node) =>
       ["href", "src"].map((name) => attribute(node, name)).filter(Boolean),
     );

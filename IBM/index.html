@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="An IBM coursework case study by Parham Moradi comparing rainfall prediction models by accuracy, Jaccard index, F1 score, and log loss.">
     <title>Rainfall Classification | Parham Moradi</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../src/styles.css">
     <link rel="stylesheet" href="../src/case-study.css">
   </head>
@@ -58,19 +59,21 @@
             <p class="eyebrow case-kicker">02 / Evaluation</p>
             <h2>Accuracy tells only part of the story</h2>
             <p>SVM led on accuracy at 83.8%, while logistic regression led on both F1 and Jaccard. Decision tree accuracy was 75.4%, the lowest of the four reported models.</p>
-            <div class="case-table-wrap" role="region" aria-label="Rainfall model comparison" tabindex="0">
-              <table class="case-table">
-                <caption>Reported model scores. A dash means no score was reported.</caption>
-                <thead>
-                  <tr><th scope="col">Model</th><th scope="col">Accuracy</th><th scope="col">Jaccard</th><th scope="col">F1 score</th><th scope="col">Log loss</th></tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row">KNN</th><td>0.818321</td><td>0.425121</td><td>0.596610</td><td>—</td></tr>
-                  <tr><th scope="row">Decision tree</th><td>0.754198</td><td>0.399254</td><td>0.570667</td><td>—</td></tr>
-                  <tr><th scope="row">Logistic regression</th><td>0.836641</td><td><strong>0.509174</strong></td><td><strong>0.674772</strong></td><td>0.38082</td></tr>
-                  <tr><th scope="row">SVM</th><td><strong>0.838168</strong></td><td>0.506977</td><td>0.672840</td><td>—</td></tr>
-                </tbody>
-              </table>
+            <div class="case-table-card">
+              <p class="case-table-caption" id="model-score-caption">Reported model scores. A dash means no score was reported.</p>
+              <div class="case-table-wrap" role="region" aria-label="Rainfall model comparison" tabindex="0">
+                <table class="case-table" aria-labelledby="model-score-caption">
+                  <thead>
+                    <tr><th scope="col">Model</th><th scope="col">Accuracy</th><th scope="col">Jaccard</th><th scope="col">F1 score</th><th scope="col">Log loss</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">KNN</th><td>0.818321</td><td>0.425121</td><td>0.596610</td><td>—</td></tr>
+                    <tr><th scope="row">Decision tree</th><td>0.754198</td><td>0.399254</td><td>0.570667</td><td>—</td></tr>
+                    <tr><th scope="row">Logistic regression</th><td>0.836641</td><td><strong>0.509174</strong></td><td><strong>0.674772</strong></td><td>0.38082</td></tr>
+                    <tr><th scope="row">SVM</th><td><strong>0.838168</strong></td><td>0.506977</td><td>0.672840</td><td>—</td></tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
             <p class="case-note"><strong>Takeaway:</strong> SVM and logistic regression were nearly tied on overall accuracy. If the goal is to identify rainy days while limiting false alarms, the F1 and Jaccard scores favor logistic regression in this comparison.</p>
           </section>
