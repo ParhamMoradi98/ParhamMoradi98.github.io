@@ -56,11 +56,20 @@ for (const [page, nodes] of docs) {
   });
 }
 
+test("the homepage and career profile list EQ Bank before TCS/CIBC", () => {
+  for (const page of ["index.html", "networking/main.html"]) {
+    const nodes = docs.get(page);
+    const eq = nodes.findIndex((node) => attribute(node, "id") === "eq-bank");
+    const cibc = nodes.findIndex((node) => attribute(node, "id") === "tcs-cibc");
+    assert.ok(eq >= 0 && eq < cibc, `${page} should list the current role first`);
+  }
+});
+
 test("quick answers and project demos use native controls", () => {
   const homepage = docs.get("index.html");
   const answers = homepage.filter((node) => node.tagName === "details");
   assert.equal(answers.length, 4);
-  assert.ok(answers.some((answer) => elements(answer).some((node) => attribute(node, "href") === "#tcs-cibc")));
+  assert.ok(answers.some((answer) => elements(answer).some((node) => attribute(node, "href") === "#eq-bank")));
   assert.equal(homepage.some((node) => node.tagName === "script"), false);
   const videos = docs.get("chatbot/index.html").filter((node) => node.tagName === "video");
   assert.equal(videos.length, 2);

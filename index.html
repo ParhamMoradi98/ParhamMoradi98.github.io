@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f8f6f0">
-    <meta name="description" content="Parham Moradi is a cloud data engineer at TCS supporting CIBC, with experience in Azure data migrations, LLM evaluation, and applied machine learning.">
+    <meta name="description" content="Parham Moradi is a data engineer at EQ Bank working on production ETL in Microsoft Fabric and Azure Synapse, with prior Azure migration experience at TCS supporting CIBC.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Parham Moradi — Cloud Data Engineering &amp; Applied ML">
-    <meta property="og:description" content="Azure data engineering, LLM evaluation, and applied machine learning.">
+    <meta property="og:description" content="Production ETL at EQ Bank, Azure data migrations, and applied machine learning.">
     <link rel="icon" href="./mark.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./src/styles.css">
     <title>Parham Moradi — Cloud Data Engineering &amp; Applied ML</title>
@@ -31,7 +31,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Cloud Data Engineering &amp; Applied ML</p>
           <h1 id="hero-title">Data pipelines for <em>real decisions.</em></h1>
-          <p class="hero-intro">I’m Parham Moradi, a cloud data engineer at TCS supporting CIBC. I build production Azure pipelines for financial data migrations. My earlier work spans LLM evaluation and hospital scheduling research.</p>
+          <p class="hero-intro">I’m Parham Moradi, a data engineer at EQ Bank. I build and run production pipelines in Microsoft Fabric and Azure Synapse, from ingesting raw data to preparing it for reporting. Previously, I led Azure migration work at TCS supporting CIBC.</p>
           <div class="actions">
             <a class="button button-solid" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
             <a class="button button-text" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -47,7 +47,7 @@
         </figure>
 
         <dl class="highlights">
-          <div><dt>Azure data engineering</dt><dd><strong>5+</strong> migrations delivered to production</dd></div>
+          <div><dt>Azure migrations · TCS / CIBC</dt><dd><strong>5+</strong> migrations delivered to production</dd></div>
           <div><dt>LLM evaluation</dt><dd><strong>10</strong> models benchmarked</dd></div>
           <div><dt>Healthcare research</dt><dd><strong>15</strong> Canadian hospital collaborators</dd></div>
         </dl>
@@ -138,8 +138,15 @@
             <h2 id="experience-title">Where I’ve<br>worked<span class="period">.</span></h2>
           </div>
           <ol class="timeline">
+            <li id="eq-bank">
+              <p class="eyebrow">Jun 2026–Present</p>
+              <h3>Data Engineer</h3>
+              <p class="organization">EQ Bank</p>
+              <p>I own production ETL pipelines in Azure Synapse Analytics and Microsoft Fabric. I build medallion architectures that ingest raw data (Bronze), clean and transform it (Silver), and prepare curated datasets for business reports and semantic models (Gold).</p>
+              <p>I design monitoring that tracks load status and flags failures at each stage. I’m building automated recovery with a target of resolving 90% of data load issues without manual intervention.</p>
+            </li>
             <li id="tcs-cibc">
-              <p class="eyebrow">Sep 2025–Present</p>
+              <p class="eyebrow">Sep 2025–Jun 2026</p>
               <h3>Cloud Data Engineer</h3>
               <p class="organization">TCS · CIBC engagement</p>
               <p>Delivered 5+ enterprise data migrations to production on Azure, leading development on two and contributing as a developer on three. Orchestrated financial data pipelines in Azure Data Factory, automated pipeline tasks with Azure Functions, and built PySpark and SQL transformations in Databricks.</p>
@@ -180,7 +187,8 @@
         <div class="skills" id="skills">
           <h3>Methods &amp; tools</h3>
           <dl>
-            <div id="azure-data-engineering"><dt>Cloud data engineering</dt><dd>Azure Data Factory, Azure Databricks, Azure Data Lake Storage, Azure Functions, Informatica</dd></div>
+            <div id="azure-data-engineering"><dt>Data platforms</dt><dd>Microsoft Fabric, Azure Synapse Analytics, Azure Data Factory, Azure Databricks, Azure Data Lake Storage, Azure Functions, Informatica</dd></div>
+            <div id="production-etl"><dt>Production ETL</dt><dd>Medallion architecture, load monitoring, automated recovery, semantic modeling, and reporting</dd></div>
             <div id="programming-frameworks"><dt>Programming &amp; ML</dt><dd>Python, SQL, PySpark, pandas, PyTorch, TensorFlow, scikit-learn</dd></div>
             <div id="data-ai-techniques"><dt>Data &amp; AI</dt><dd>LLM evaluation, transformers, retrieval, reinforcement learning, optimization</dd></div>
             <div id="tools-technologies"><dt>Engineering</dt><dd>FastAPI, Flask, FAISS, LangChain, Docker, Kubernetes, CI/CD</dd></div>
@@ -198,7 +206,7 @@
         <div class="questions">
           <details>
             <summary>What do you work on now?</summary>
-            <p>I build and support Azure pipelines that migrate financial data at scale. In my <a href="#tcs-cibc">current role supporting CIBC</a>, I use Data Factory to orchestrate pipelines, Databricks and PySpark to transform data, and SQL and Informatica to check data quality.</p>
+            <p>In my <a href="#eq-bank">current role at EQ Bank</a>, I run production ETL in Microsoft Fabric and Azure Synapse. I build pipelines that turn raw data into reporting datasets and add monitoring and automated recovery so failed loads need less manual work.</p>
           </details>
           <details>
             <summary>What have you built with LLMs?</summary>
